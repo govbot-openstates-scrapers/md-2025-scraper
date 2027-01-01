@@ -1,0 +1,2017 @@
+status: 200
+encoding: utf-8
+Cache-Control: private,no-store, must-revalidate, max-age=0
+Pragma: no-cache
+Content-Type: text/html; charset=utf-8
+Content-Encoding: gzip
+Expires: 0
+Vary: Accept-Encoding
+Server: Microsoft-IIS/10.0
+X-AspNetMvc-Version: 5.2
+X-AspNet-Version: 4.0.30319
+X-Powered-By: ASP.NET
+Date: Fri, 01 Jan 2027 02:57:06 GMT
+Content-Length: 14584
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Floor Actions - House</title>
+    <link href="/mgawebsite/Content/css?v=YyDqYqujcXri9LyPwgEJ19ReK_0RYfKCazmVmq-LYOo1" rel="stylesheet"/>
+
+    <script src="/mgawebsite/bundles/modernizr?v=inCVuEFe6J4Q07A0AcRsbJic_UE5MwpRMNGcOtk94TE1"></script>
+
+    <link href="https://use.typekit.net/rnf4kpu.css" rel="stylesheet" type="text/css">
+    <script src="/mgawebsite/Scripts/AccessibilityWidget.js"></script>
+</head>
+
+    <body>
+
+        <div class="container-fluid rounded view-page-content" style="min-height: 35.25rem;">
+            
+
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-sm-12">
+
+
+                        <h2>House Floor Actions (4/1/2025)</h2>
+        </div>
+    </div>
+    <p></p>
+    <div class="row">
+        <div class="media-width">
+            <div class="stream-div">
+                    <div class="embed-responsive embed-responsive-16by9">
+        <iframe class="embed-responsive-item" src=/MediaContent/2153725a-d570-43e5-bfcb-85f613addeb3.mp4
+                allow="autoplay" allowfullscreen></iframe>
+    </div>
+
+<input Value="False" data-val="true" data-val-required="The StreamUnavailable field is required." id="stream-status" name="StreamUnavailable" type="hidden" value="False" />
+            </div>
+
+            
+            <p></p>
+            <div class="agendaline_div_1">
+<div class="list-group">
+                <h6 class="agenda-header agenda-head p-2">
+                    House
+                     Agenda for Proceedings No.  55 
+                </h6>
+                <div class="agendaline_div">
+                                        <a href="/mgawebsite/FloorActions/Agenda/house-55-?ys=2025RS#YeasAndNays1   "
+                                           target="_blank" class="list-group-item list-group-item-action d-flex justify-content-between align-content-center agenda_link">
+                                            Message from the Senate: Yeas and Nays No. 1
+                                            <span class="badge badge-default float-right mt-2">Completed</span>
+                                        </a>
+                                        <a href="/mgawebsite/FloorActions/Agenda/house-55-?ys=2025RS#IntroductorySenateBills25   "
+                                           target="_blank" class="list-group-item list-group-item-action d-flex justify-content-between align-content-center agenda_link">
+                                            Message from the Senate: Consent Calendar of Introductory Senate Bills No. 25
+                                            <span class="badge badge-default float-right mt-2">Completed</span>
+                                        </a>
+                                        <a href="/mgawebsite/FloorActions/Agenda/house-55-?ys=2025RS#CommitteeReport37hgo"
+                                           target="_blank" class="list-group-item list-group-item-action d-flex justify-content-between align-content-center agenda_link">
+                                            Health and Government Operations Committee Report No. 37
+                                            <span class="badge badge-default float-right mt-2">Completed</span>
+                                        </a>
+                                        <a href="/mgawebsite/FloorActions/Agenda/house-55-?ys=2025RS#CommitteeReport38hgo"
+                                           target="_blank" class="list-group-item list-group-item-action d-flex justify-content-between align-content-center agenda_link">
+                                            Health and Government Operations Committee Report No. 38
+                                            <span class="badge badge-default float-right mt-2">Completed</span>
+                                        </a>
+                                        <a href="/mgawebsite/FloorActions/Agenda/house-55-?ys=2025RS#CommitteeReport39hgo"
+                                           target="_blank" class="list-group-item list-group-item-action d-flex justify-content-between align-content-center agenda_link">
+                                            Health and Government Operations Committee Report No. 39
+                                            <span class="badge badge-default float-right mt-2">Completed</span>
+                                        </a>
+                                        <a href="/mgawebsite/FloorActions/Agenda/house-55-?ys=2025RS#CommitteeReport40hgo"
+                                           target="_blank" class="list-group-item list-group-item-action d-flex justify-content-between align-content-center agenda_link">
+                                            Health and Government Operations Committee Report No. 40
+                                            <span class="badge badge-default float-right mt-2">Completed</span>
+                                        </a>
+                                        <a href="/mgawebsite/FloorActions/Agenda/house-55-?ys=2025RS#SpecialOrders56   "
+                                           target="_blank" class="list-group-item list-group-item-action d-flex justify-content-between align-content-center agenda_link">
+                                            Special Order Calendar No. 56
+                                            <span class="badge badge-default float-right mt-2">Completed</span>
+                                        </a>
+                                        <a href="/mgawebsite/FloorActions/Agenda/house-55-?ys=2025RS#SpecialOrders57   "
+                                           target="_blank" class="list-group-item list-group-item-action d-flex justify-content-between align-content-center agenda_link">
+                                            Special Order Calendar No. 57
+                                            <span class="badge badge-default float-right mt-2">Completed</span>
+                                        </a>
+                                        <a href="/mgawebsite/FloorActions/Agenda/house-55-?ys=2025RS#SpecialOrders58   "
+                                           target="_blank" class="list-group-item list-group-item-action d-flex justify-content-between align-content-center agenda_link">
+                                            Special Order Calendar No. 58
+                                            <span class="badge badge-default float-right mt-2">Completed</span>
+                                        </a>
+                                        <a href="/mgawebsite/FloorActions/Agenda/house-55-?ys=2025RS#SpecialOrders59   "
+                                           target="_blank" class="list-group-item list-group-item-action d-flex justify-content-between align-content-center agenda_link">
+                                            Special Order Calendar No. 59
+                                            <span class="badge badge-default float-right mt-2">Completed</span>
+                                        </a>
+                                        <a href="/mgawebsite/FloorActions/Agenda/house-55-?ys=2025RS#SpecialOrders60   "
+                                           target="_blank" class="list-group-item list-group-item-action d-flex justify-content-between align-content-center agenda_link">
+                                            Special Order Calendar No. 60
+                                            <span class="badge badge-default float-right mt-2">Completed</span>
+                                        </a>
+                                        <a href="/mgawebsite/FloorActions/Agenda/house-55-?ys=2025RS#ThirdReadingCalendarHouseBills119   "
+                                           target="_blank" class="list-group-item list-group-item-action d-flex justify-content-between align-content-center agenda_link">
+                                            Calendar of Third Reading House Bills No. 119
+                                            <span class="badge badge-default float-right mt-2">Completed</span>
+                                        </a>
+                                        <a href="/mgawebsite/FloorActions/Agenda/house-55-?ys=2025RS#ThirdReadingCalendarSenateBills6   "
+                                           target="_blank" class="list-group-item list-group-item-action d-flex justify-content-between align-content-center agenda_link">
+                                            Calendar of Third Reading Senate Bills No. 6
+                                            <span class="badge badge-default float-right mt-2">Completed</span>
+                                        </a>
+                                        <a href="/mgawebsite/FloorActions/Agenda/house-55-?ys=2025RS#ThirdReadingCalendarSenateBills7   "
+                                           target="_blank" class="list-group-item list-group-item-action d-flex justify-content-between align-content-center agenda_link">
+                                            Calendar of Third Reading Senate Bills No. 7
+                                            <span class="badge badge-default float-right mt-2">Completed</span>
+                                        </a>
+                                        <a href="/mgawebsite/FloorActions/Agenda/house-55-?ys=2025RS#ThirdReadingCalendarSenateBills18   "
+                                           target="_blank" class="list-group-item list-group-item-action d-flex justify-content-between align-content-center agenda_link">
+                                            Calendar of Third Reading Senate Bills No. 18
+                                            <span class="badge badge-default float-right mt-2">Completed</span>
+                                        </a>
+                                        <a href="/mgawebsite/FloorActions/Agenda/house-55-?ys=2025RS#ThirdReadingCalendarSenateBills19   "
+                                           target="_blank" class="list-group-item list-group-item-action d-flex justify-content-between align-content-center agenda_link">
+                                            Calendar of Third Reading Senate Bills No. 19
+                                            <span class="badge badge-default float-right mt-2">Completed</span>
+                                        </a>
+                </div>
+</div>
+            </div>
+        </div>
+
+        <div class="col-sm-6">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-sm-12">
+                        <div class="proceedline_div pr-0 no-footer">
+
+        <table class="table table-striped proceedline">
+            <thead class="table-header">
+                <tr>
+                    <th>House Proceedings No. 55 </th>
+                </tr>
+            </thead>
+            <tbody>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Convened 10:15 AM, Legislative Day 03/15/25, Calendar Day 04/01/25
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Quorum:   <a href="/2025RS/votes/house/0968.pdf" target="_blank">131</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Message from the Executive
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Proclaiming an Extended Session
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Message from the Senate - Senate Bills No. 25
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0382?ys=2025RS" target="_blank" title="Consumer Protection - Right to Repair - Powered Wheelchairs">SB 382</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Referred Rules and Executive Nominations
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0407?ys=2025RS" target="_blank" title="State Board of Nursing - Advanced Practice Nursing Licensure and Specialty Certification - Reciprocity Discussions (Maryland Border States Advanced Practice Nursing Act)">SB 407</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Referred Rules and Executive Nominations
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0632?ys=2025RS" target="_blank" title="Correctional Services - Comprehensive Rehabilitative Prerelease Services - Female Incarcerated Individuals (The Monica Cooper Prerelease Act)">SB 632</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Referred Rules and Executive Nominations
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0635?ys=2025RS" target="_blank" title="Wildlife - Protections and Highway Crossings">SB 635</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Referred Rules and Executive Nominations
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0653?ys=2025RS" target="_blank" title="Procurement - Employee Stock Ownership Plan Preference - Pilot">SB 653</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Referred Rules and Executive Nominations
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0808?ys=2025RS" target="_blank" title="Prince George's County - Stop Sign Monitoring Systems - School Bus Stops">SB 808</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Referred Rules and Executive Nominations
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0921?ys=2025RS" target="_blank" title="Health Insurance - Step Therapy or Fail-First Protocols - Drugs to Treat Associated Conditions of Advanced Metastatic Cancer">SB 921</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Referred Rules and Executive Nominations
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0975?ys=2025RS" target="_blank" title="Health Insurance - Coverage for Specialty Drugs">SB 975</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Referred Rules and Executive Nominations
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Yeas and Nays  No. 1Consent Calendar No. 1
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0003?ys=2025RS" target="_blank" title="State Board of Physical Therapy Examiners - Revisions">HB 3</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0011?ys=2025RS" target="_blank" title="Health Insurance - Access to Nonparticipating Providers - Referrals, Additional Assistance, and Coverage">HB 11</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0012?ys=2025RS" target="_blank" title="Cannabis - Sale and Distribution - Tetrahydrocannabinol Offenses">HB 12</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0033?ys=2025RS" target="_blank" title="Department of Service and Civic Innovation - Maryland Corps Program Service Year Option Pathways - Revisions">HB 33</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0043?ys=2025RS" target="_blank" title="Federally Qualified Health Centers Grant Program - Acquisition of Land">HB 43</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0054?ys=2025RS" target="_blank" title="Health Services Cost Review Commission – User Fee Assessment – Repeal of Sunset">HB 54</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0063?ys=2025RS" target="_blank" title="State Board of Public Accountancy - Sunset Extension and Report">HB 63</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0092?ys=2025RS" target="_blank" title="Heating, Ventilation, Air–Conditioning, and Refrigeration Contractors – License Restoration">HB 92</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0094?ys=2025RS" target="_blank" title="Opioid-Associated Disease Prevention and Outreach Programs - Appeals and Membership of Standing Advisory Committee">HB 94</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0100?ys=2025RS" target="_blank" title="Insurance Pooling - Public Entity - Definition">HB 100</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0114?ys=2025RS" target="_blank" title="Pesticide and Pest Control - Revisions to Pesticide Applicator's Law and Repeal of Obsolete Provisions">HB 114</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0127?ys=2025RS" target="_blank" title="Department of Housing and Community Development - Maryland Housing Rehabilitation Program - Local Rehabilitation Program Administration">HB 127</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0158?ys=2025RS" target="_blank" title="Department of Aging - Senior Call-Check and Social Connections Program">HB 158</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0170?ys=2025RS" target="_blank" title="Health - Maternal and Child Health Population Health Improvement Fund - Use">HB 170</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0181?ys=2025RS" target="_blank" title="Military Department – Chief of Staff and Aides – Appointment Authority">HB 181</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0214?ys=2025RS" target="_blank" title="Human Services - Maryland Assistive Technology Program - Establishment">HB 214</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0230?ys=2025RS" target="_blank" title="Maryland Public Ethics Law - Training and Financial Disclosure Requirements - Revisions">HB 230</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0251?ys=2025RS" target="_blank" title="Human Services – Local Departments of Social Services – Audits">HB 251</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0256?ys=2025RS" target="_blank" title="Health Occupations Boards - Membership Alteration and Sunset Extensions">HB 256</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0262?ys=2025RS" target="_blank" title="Department of Agriculture - Maryland Agricultural Commission and Young Farmers">HB 262</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0268?ys=2025RS" target="_blank" title="Hospitals - Financial Assistance and Collection of Debts - Policies">HB 268</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0276?ys=2025RS" target="_blank" title="State Government - Forms - Reporting Requirement - Repeal">HB 276</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0279?ys=2025RS" target="_blank" title="Municipalities - Annexation Resolutions - Submission to Department of Planning">HB 279</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0288?ys=2025RS" target="_blank" title="Maryland Transportation Authority – Tolls, Fees, and Other Charges – Temporary Adjustments">HB 288</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0331?ys=2025RS" target="_blank" title="Public Information Act - Public Access Ombudsman - Delegation of Powers">HB 331</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0334?ys=2025RS" target="_blank" title="Workgroup on Newborn Nurse Home Visiting Services - Establishment">HB 334</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0345?ys=2025RS" target="_blank" title="Interstate Social Work Licensure Compact">HB 345</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0455?ys=2025RS" target="_blank" title="Braille Flag Memorial Act of 2025">HB 455</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0459?ys=2025RS" target="_blank" title="Counties - Cancer Screening for Professional Firefighters - Required Coverage (James "Jimmy" Malone Act)">HB 459</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0469?ys=2025RS" target="_blank" title="Local Government - Annapolis and Anne Arundel County Conference and Visitors Bureau Designation">HB 469</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0514?ys=2025RS" target="_blank" title="Health Occupations - State Board of Chiropractic Examiners - Revisions">HB 514</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0538?ys=2025RS" target="_blank" title="Department of Human Services - Federal Commodity Supplemental Food Program - Administration">HB 538</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0553?ys=2025RS" target="_blank" title="Maryland Medical Assistance Program - Maternal Health Self-Measured Blood Pressure Monitoring">HB 553</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0565?ys=2025RS" target="_blank" title="State Board of Pharmacy - Renewal Notices - Electronic Means">HB 565</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0573?ys=2025RS" target="_blank" title="State Board of Dental Examiners - Expanded Function Dental Assistants - Education and Reinstatement">HB 573</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0577?ys=2025RS" target="_blank" title="Business Regulation - Enforcement for Miscellaneous State Business Licenses - Study">HB 577</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0666?ys=2025RS" target="_blank" title="Maryland Medical Assistance Program and Health Insurance - Required Coverage for Calcium Score Testing">HB 666</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0749?ys=2025RS" target="_blank" title="Washington County - Public Safety - Buildings Used for Agritourism">HB 749</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0838?ys=2025RS" target="_blank" title="Health Occupations - Licensed Direct-Entry Midwives - Revisions">HB 838</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0967?ys=2025RS" target="_blank" title="Somerset County Code of Public Local Laws - 2025 Edition - Legalization">HB 967</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0968?ys=2025RS" target="_blank" title="Business Regulation – Licensing – Definition of Storage Warehouse">HB 968</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB1355?ys=2025RS" target="_blank" title="Health Insurance - Required Coverage - Hearing Aids">HB 1355</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB1443?ys=2025RS" target="_blank" title="Local Government - Hiring and Promotion Preferences for Veterans and Spouses of Service Members and Veterans (Families Serve Act)">HB 1443</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB1450?ys=2025RS" target="_blank" title="Maryland Small Business Innovation Research and Technology Transfer Incentive Program - Alterations">HB 1450</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Returned Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Special Orders  No. 58
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0503?ys=2025RS" target="_blank" title="Land Use - Regional Housing Infrastructure Gap (Housing for Jobs Act)">HB 503</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment {<a href="/2025RS/amds/bil_0003/HB0503_45332001.pdf" target="_blank">453320/1</a>   (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/adams01?ys=2025RS" target="_blank">Delegate Adams</a>)  Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment {<a href="/2025RS/amds/bil_0003/HB0503_75362501.pdf" target="_blank">753625/1</a>   (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/morgan02?ys=2025RS" target="_blank">Delegate M. Morgan</a>)  Rejected <a href="/2025RS/votes/house/0969.pdf" target="_blank">(37-97)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment {<a href="/2025RS/amds/bil_0003/HB0503_63332501.pdf" target="_blank">633325/1</a>   (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/szeliga?ys=2025RS" target="_blank">Delegate Szeliga</a>)  Rejected <a href="/2025RS/votes/house/0970.pdf" target="_blank">(37-97)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Second Reading Passed with Amendments
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Special Orders  No. 59
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0911?ys=2025RS" target="_blank" title="Real Property - Landlord and Tenant - Family Child Care Homes">HB 911</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Second Reading Passed with Amendments
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Special Orders  No. 60
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB1348?ys=2025RS" target="_blank" title="Consumer Protection - Solicitation Following a Disaster - Prohibition">HB 1348</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment {<a href="/2025RS/amds/bil_0008/HB1348_47362501.pdf" target="_blank">473625/1</a>   (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/nawrocki01?ys=2025RS" target="_blank">Delegate Nawrocki</a>)  Rejected <a href="/2025RS/votes/house/0971.pdf" target="_blank">(37-98)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment {<a href="/2025RS/amds/bil_0008/HB1348_88312801.pdf" target="_blank">883128/1</a>   (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/szeliga?ys=2025RS" target="_blank">Delegate Szeliga</a>)  Rejected <a href="/2025RS/votes/house/0972.pdf" target="_blank">(37-97)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Second Reading Passed with Amendments
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Special Orders  No. 56
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0040?ys=2025RS" target="_blank" title="Vehicle Laws - Towed, Removed, or Abandoned Vehicles - Electronic Notice to Owner">SB 40</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Second Reading Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Special Orders  No. 57
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0351?ys=2025RS" target="_blank" title="Creation of a State Debt - Maryland Consolidated Capital Bond Loan of 2025, and the Maryland Consolidated Capital Bond Loans of 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, and 2024">HB 351</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Favorable with Amendments
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#1) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#2-7) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#8-18) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#19-25) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#26-109) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#110) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#111-118) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Favorable with Amendments Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Second Reading Passed with Amendments
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Committee Report  No. 37 Health and Government Operations
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0349?ys=2025RS" target="_blank" title="Medical Debt - Complaints for Money Judgment and Real Property Liens">SB 349</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Favorable Adopted Second Reading Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0547?ys=2025RS" target="_blank" title="Commission to Study Health Insurance Pooling - Establishment">SB 547</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Favorable Adopted Second Reading Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0587?ys=2025RS" target="_blank" title="State Government - Maryland Reparations Commission">SB 587</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Favorable Adopted Second Reading Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Motion Reconsider Second Reading  (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/jones?ys=2025RS" target="_blank">Delegate A. Jones</a>)  Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment {<a href="/2025RS/amds/bil_0007/SB0587_27342601.pdf" target="_blank">273426/1</a>   (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/nawrocki01?ys=2025RS" target="_blank">Delegate Nawrocki</a>)  Rejected <a href="/2025RS/votes/house/0973.pdf" target="_blank">(34-100)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment {<a href="/2025RS/amds/bil_0007/SB0587_72332601.pdf" target="_blank">723326/1</a>   (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/fisher?ys=2025RS" target="_blank">Delegate Fisher</a>)  Rejected <a href="/2025RS/votes/house/0974.pdf" target="_blank">(37-99)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Second Reading Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0956?ys=2025RS" target="_blank" title="Health Insurance - Medicare Supplement Policies - Insurance Producer Commission">SB 956</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Favorable Adopted Second Reading Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Committee Report  No. 40 Health and Government Operations
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0248?ys=2025RS" target="_blank" title="Department of Service and Civic Innovation - Maryland Corps Program Service Year Option Pathways - Revisions">SB 248</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Favorable Adopted Second Reading Passed
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Committee Report  No. 38 Health and Government Operations
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0357?ys=2025RS" target="_blank" title="Prescription Drug Affordability Board - Authority and Stakeholder Council Membership (Lowering Prescription Drug Costs for All Marylanders Now Act)">SB 357</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Favorable with Amendments {<a href="/2025RS/amds/bil_0007/SB0357_87352701.pdf" target="_blank">873527/1</a> Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Second Reading Passed with Amendments
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0474?ys=2025RS" target="_blank" title="Health Insurance - Adverse Decisions - Notices, Reporting, and Examinations">SB 474</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Favorable with Amendments {<a href="/2025RS/amds/bil_0004/SB0474_12322501.pdf" target="_blank">123225/1</a> Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Second Reading Passed with Amendments
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Committee Report  No. 39 Health and Government Operations
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0962?ys=2025RS" target="_blank" title="Public Health - Pediatric Hospital Overstay Patients">HB 962</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Favorable with Amendments {<a href="/2025RS/amds/bil_0002/HB0962_69302401.pdf" target="_blank">693024/1</a> Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Second Reading Passed with Amendments
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Quorum:   <a href="/2025RS/votes/house/0975.pdf" target="_blank">136</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Third Reading Calendar - House Bills or Resolutions  No. 119
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0384?ys=2025RS" target="_blank" title="Maryland Disability Service Animal Program - Established">HB 384</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/0976.pdf" target="_blank">(130-4)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0757?ys=2025RS" target="_blank" title="Professional and Volunteer Firefighter Innovative Cancer Screening Technologies Program - Funding">HB 757</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/0977.pdf" target="_blank">(135-0)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0793?ys=2025RS" target="_blank" title="University System of Maryland - Academic Facilities Bonding Authority">HB 793</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/0978.pdf" target="_blank">(135-0)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB1126?ys=2025RS" target="_blank" title="Unemployment Insurance - Child Support Arrearage to Work Pilot Program - Established">HB 1126</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/0979.pdf" target="_blank">(120-14)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB1470?ys=2025RS" target="_blank" title="Prince George's County - Chesapeake and Atlantic Coastal Bays Critical Area Protection Program - Cutting or Clearing Trees MC/PG 113-25">HB 1470</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/0980.pdf" target="_blank">(136-0)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Third Reading Calendar - Senate Bills or Resolutions  No. 6
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0005?ys=2025RS" target="_blank" title="Maryland Health Benefit Exchange – State–Based Young Adult Health Insurance Subsidies Pilot Program – Sunset Repeal">SB 5</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/0981.pdf" target="_blank">(100-36)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0043?ys=2025RS" target="_blank" title="Maryland Department of Health - Forensic Review Board - Established">SB 43</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/0982.pdf" target="_blank">(136-0)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0047?ys=2025RS" target="_blank" title="State Board of Physical Therapy Examiners - Revisions">SB 47</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/0983.pdf" target="_blank">(136-0)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0590?ys=2025RS" target="_blank" title="Motor Vehicles - Reckless, Negligent, and Aggressive Driving (Sergeant Patrick Kepp Act)">SB 590</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/0984.pdf" target="_blank">(136-0)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0618?ys=2025RS" target="_blank" title="Vehicle Laws - Licenses, Identification Cards, and Moped Operator's Permits - Notation of Nonapparent Disability (Eric's ID Law)">SB 618</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/0985.pdf" target="_blank">(135-0)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0707?ys=2025RS" target="_blank" title="Vehicle Laws - Medical Exemption for Enhanced Tinted Windows - Time Limitation">SB 707</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/0986.pdf" target="_blank">(136-0)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Third Reading Calendar - Senate Bills or Resolutions  No. 7
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0072?ys=2025RS" target="_blank" title="Health Occupations Boards - English Proficiency Requirements and Licensure by Endorsement for Nursing">SB 72</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/0987.pdf" target="_blank">(106-29)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0085?ys=2025RS" target="_blank" title="Braille Flag Memorial Act of 2025">SB 85</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/0988.pdf" target="_blank">(134-0)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0174?ys=2025RS" target="_blank" title="Interstate Social Work Licensure Compact">SB 174</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/0989.pdf" target="_blank">(127-7)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0641?ys=2025RS" target="_blank" title="Health Insurance - Required Coverage - Hearing Aids">SB 641</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/0990.pdf" target="_blank">(136-0)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0674?ys=2025RS" target="_blank" title="Maryland Commission for Women - Maryland Collaborative to Advance Implementation of Coverage of Over-the-Counter Birth Control">SB 674</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/0991.pdf" target="_blank">(99-34)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0790?ys=2025RS" target="_blank" title="Behavioral Health Advisory Council and the Commission on Behavioral Health Care Treatment and Access - Plan to Implement Early and Periodic Screening, Diagnostic, and Treatment Requirements">SB 790</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/0992.pdf" target="_blank">(135-0)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0795?ys=2025RS" target="_blank" title="State Procurement Preferences - Blind Industries and Services of Maryland - Packaging and Repackaging">SB 795</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/0993.pdf" target="_blank">(135-0)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Third Reading Calendar - Senate Bills or Resolutions  No. 18
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0103?ys=2025RS" target="_blank" title="Boating Accidents - Reporting Requirement - Property Damage">SB 103</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/0994.pdf" target="_blank">(136-0)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0162?ys=2025RS" target="_blank" title="Agriculture - Departmental Authority Over Identification, Inspection, and Sale of Cantaloupes - Repeal">SB 162</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/0995.pdf" target="_blank">(136-0)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0238?ys=2025RS" target="_blank" title="Department of Housing and Community Development - Maryland Housing Rehabilitation Program - Local Rehabilitation Program Administration">SB 238</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/0996.pdf" target="_blank">(119-16)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0436?ys=2025RS" target="_blank" title="Maryland Department of Labor - Study on Building Code Requirements for Single-Staircase Buildings">SB 436</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/0997.pdf" target="_blank">(113-23)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0606?ys=2025RS" target="_blank" title="Residential Real Property - Tenants' Right of First Refusal">SB 606</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/0998.pdf" target="_blank">(98-36)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0722?ys=2025RS" target="_blank" title="Department of the Environment - Definition of Ecological Restoration">SB 722</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/0999.pdf" target="_blank">(136-0)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Third Reading Calendar - Senate Bills or Resolutions  No. 19
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0009?ys=2025RS" target="_blank" title="Maryland Higher Education Commission - Academic Program Approval - Revisions">SB 9</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/1000.pdf" target="_blank">(136-0)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0142?ys=2025RS" target="_blank" title="Marriage - Confidential Communication">SB 142</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/1001.pdf" target="_blank">(136-0)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0273?ys=2025RS" target="_blank" title="Peace Orders and Protective Orders - Military Protection Orders">SB 273</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/1002.pdf" target="_blank">(135-0)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0274?ys=2025RS" target="_blank" title="Criminal Procedure - Child Victims - Testimony in Child Abuse Cases">SB 274</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/1003.pdf" target="_blank">(136-0)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0347?ys=2025RS" target="_blank" title="Adult Protective Services - Investigations and Disclosure of Information">SB 347</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/1004.pdf" target="_blank">(135-0)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0548?ys=2025RS" target="_blank" title="Family Law - Child Custody - Determinations">SB 548</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/1005.pdf" target="_blank">(136-0)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/SB0669?ys=2025RS" target="_blank" title="Public Safety - Rape Kit Testing - Tracking Program and Grant Fund">SB 669</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Third Reading Passed <a href="/2025RS/votes/house/1006.pdf" target="_blank">(136-0)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Announcements
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Quorum:   <a href="/2025RS/votes/house/1007.pdf" target="_blank">132</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Adjourned 12:09 PM, until Apr 01, 2025 at 4:00 PM, (Legislative Day 03/16)  
+                                        </td>
+
+                        </tr>
+            </tbody>
+        </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+        </div>
+
+        <footer>
+            
+<div class="footer">
+
+
+    <!-- Footer Links -->
+    <div class="container-fluid text-center text-md-left">
+
+        <!-- Grid row -->
+        <div class="row">
+
+            <!-- Grid column -->
+            <div class="col-md-2 mx-auto">
+
+                <img src="/Images/Current/Shared/Seal_of_Maryland.png" class="footer-seal" alt="Maryland General Assembly" />
+
+            </div>
+            <!-- Grid column -->
+
+            <hr class="clearfix w-100 d-md-none">
+
+            <!-- Grid column -->
+            <div class="col-md-3 mx-auto">
+
+                <!-- Links -->
+                <div class="footer-header mt-1 mb-1">Helpful Links</div>
+
+                <ul class="list-unstyled">
+                    <li>
+                        <div class="footer-content"><a class="footer-links" href="https://www.maryland.gov/Pages/default.aspx" rel="noreferrer noopener" target="_blank">Executive Branch</a></div>
+                    </li>
+                    <li>
+                        <div class="footer-content"><a class="footer-links" href="https://www.courts.state.md.us/" rel="noreferrer noopener" target="_blank">Judicial Branch</a></div>
+                    </li>
+                    <li>
+                        <div class="footer-content"><a class="footer-links" href="http://dls.maryland.gov/home/" rel="noreferrer noopener" target="_blank">Department of Legislative Services</a></div>
+                    </li>
+                    <li>
+                        <div class="footer-content"><a class="footer-links" href="https://www.ola.state.md.us/" rel="noreferrer noopener" target="_blank">Office of Legislative Audits</a></div>
+                    </li>
+                    <li>
+                        <div class="footer-content"><a class="footer-links" href="https://www.ola.state.md.us/fraud/ola-fraud-hotline/" rel="noreferrer noopener" target="_blank">Report Fraud & Abuse in State Government</a></div>
+                    </li>
+                </ul>
+
+            </div>
+            <!-- Grid column -->
+
+            <hr class="clearfix w-100 d-md-none">
+
+            <!-- Grid column -->
+            <div class="col-md-3 mx-auto">
+
+                <!-- Links -->
+                <div class="footer-header mt-1 mb-1">Quick Links</div>
+
+                <ul class="list-unstyled">
+                    <li>
+                        <div class="footer-content"><a class="footer-links" href="http://dls.maryland.gov/library/educational-tours/" target="_blank">Guided Tours</a></div>
+                    </li>
+                    <li>
+                        <div class="footer-content"><a class="footer-links" href="/mgawebsite/Information/Text/contact_us">Contact Us</a></div>
+                    </li>
+                    <li>
+                        <div class="footer-content"><a class="footer-links" href="/mgawebsite/Information/Text/visit">Visit</a></div>
+                    </li>
+                    <li>
+                        <div class="footer-content"><a class="footer-links" href="/mgawebsite/Information/Text/about_mga">About the General Assembly</a></div>
+                    </li>
+                    <li>
+                        <div class="footer-content"><a class="footer-links" href="/mgawebsite/Information/Text/access">Accessibility</a></div>
+                    </li>
+                    <li>
+                        <div class="footer-content"><a class="footer-links" href="/mgawebsite/Information/Text/privacy_notice">Privacy Notice</a></div>
+                    </li>
+                    <li>
+                        <div class="footer-content"><a class="footer-links" rel="noreferrer noopener" target="_blank" href="/mgawebsite/Information/VideoTutorials">Video Tutorials</a></div>
+
+                    </li>
+                </ul>
+
+            </div>
+            <!-- Grid column -->
+
+            <hr class="clearfix w-100 d-md-none">
+
+            <!-- Grid column -->
+            <div class="col-md-3 mx-auto">
+
+                <!-- Links -->
+                <div class="footer-header mt-1 mb-1">Helpful Tools</div>
+
+                <ul class="list-unstyled">
+                    <li>
+                        <div class="footer-content">Download <a href="#" class="footer-links" data-toggle="modal" data-target="#legislative-data">Legislative Data</a>
+
+<!-- Modal -->
+<div class="modal fade contactForm modal-color" id="legislative-data" tabindex="-1" role="dialog" aria-labelledby="legislativeDataLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title bold-text modal-text-color" id="legislativeDataLabel">Open Legislative Data Download</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-text-color">You are about to download a "comma-separated values" (CSV) file and/or a JSON file.</div>
+
+                <div class="btn-style modal-text-color">
+                    <text class="bold-text">The file includes</text> information such as number, sponsor, title, legislative status, synopsis, committee assignments,
+                    legislative history, hearing dates, etc for each piece of legislation introduced during the selected legislative session.
+                </div>
+
+                <div class="btn-style modal-text-color">
+                    <text class="bold-text">A word about the file format:</text> CSV and JSON files are common file formats, widely supported by consumer and business applications and is used to move data between programs.
+                    The file you download can be imported into Excel, a text editor, browser, or any other application that supports the CSV and JSON formats. To save, right-click button and save as desired file format.
+                </div>
+
+                <div class="modal-text-color modal-style">
+                    <ul class="list-unstyled">
+                        <li class="modal-style">
+                            2027 Regular Session <a href="/2027rs/misc/billsmasterlist/BillMasterList.csv" type="button" class="btn btn-primary msg-style">CSV</a>
+                            <a href="/2027rs/misc/billsmasterlist/legislation.json" type="button" class="btn btn-primary msg-style" target="_blank">JSON</a>
+                            &nbsp;*Updated hourly
+                        </li>
+
+                        <li class="modal-style">
+                            2026 Special Session <a href="/2026s1/misc/billsmasterlist/BillMasterList.csv" type="button" class="btn btn-primary msg-style">CSV</a>
+                            <a href="/2026s1/misc/billsmasterlist/legislation.json" type="button" class="btn btn-primary msg-style" target="_blank">JSON</a>
+                        </li>
+
+                        <li class="modal-style">
+                            2026 Regular Session <a href="/2026rs/misc/billsmasterlist/BillMasterList.csv" type="button" class="btn btn-primary msg-style">CSV</a>
+                            <a href="/2026rs/misc/billsmasterlist/legislation.json" type="button" class="btn btn-primary msg-style" target="_blank">JSON</a>
+                        </li>
+
+                        <li class="modal-style">
+                            2025 Regular Session <a href="/2025rs/misc/billsmasterlist/BillMasterList.csv" type="button" class="btn btn-primary msg-style">CSV</a>
+                            <a href="/2025rs/misc/billsmasterlist/legislation.json" type="button" class="btn btn-primary msg-style" target="_blank">JSON</a>
+                        </li>
+
+                        <li class="modal-style">
+                            2024 Regular Session <a href="/2024rs/misc/billsmasterlist/BillMasterList.csv" type="button" class="btn btn-primary msg-style">CSV</a>
+                            <a href="/2024rs/misc/billsmasterlist/legislation.json" type="button" class="btn btn-primary msg-style" target="_blank">JSON</a>
+                        </li>
+
+                        <li class="modal-style">
+                            2023 Regular Session <a href="/2023rs/misc/billsmasterlist/BillMasterList.csv" type="button" class="btn btn-primary msg-style">CSV</a>
+                            <a href="/2023rs/misc/billsmasterlist/legislation.json" type="button" class="btn btn-primary msg-style" target="_blank">JSON</a>
+                        </li>
+
+                        <li class="modal-style">
+                            2022 Regular Session <a href="/2022rs/misc/billsmasterlist/BillMasterList.csv" type="button" class="btn btn-primary msg-style">CSV</a>
+                            <a href="/2022rs/misc/billsmasterlist/legislation.json" type="button" class="btn btn-primary msg-style" target="_blank">JSON</a>
+                        </li>
+
+                        <li class="modal-style">
+                            2021 Special Session <a href="/2021s1/misc/billsmasterlist/BillMasterList.csv" type="button" class="btn btn-primary msg-style">CSV</a>
+                            <a href="/2021s1/misc/billsmasterlist/legislation.json" type="button" class="btn btn-primary msg-style" target="_blank">JSON</a>
+                        </li>
+
+                        <li class="modal-style">
+                            2021 Regular Session <a href="/2021rs/misc/billsmasterlist/BillMasterList.csv" type="button" class="btn btn-primary msg-style">CSV</a>
+                            <a href="/2021rs/misc/billsmasterlist/legislation.json" type="button" class="btn btn-primary msg-style" target="_blank">JSON</a>
+                        </li>
+
+                        <li class="modal-style">
+                            2020 Regular Session <a href="/2020rs/misc/billsmasterlist/BillMasterList.csv" type="button" class="btn btn-primary msg-style">CSV</a>
+                            <a href="/2020rs/misc/billsmasterlist/legislation.json" type="button" class="btn btn-primary msg-style" target="_blank">JSON</a>
+                        </li>
+
+
+                        <li class="modal-style">
+                            2019 Regular Session <a href="/2019rs/misc/billsmasterlist/BillMasterList.csv" type="button" class="btn btn-primary msg-style">CSV</a>
+                            <a href="/2019rs/misc/billsmasterlist/legislation.json" type="button" class="btn btn-primary msg-style" target="_blank">JSON</a>
+                        </li>
+
+
+                        <li class="modal-style">
+                            2018 Regular Session <a href="/2018rs/misc/billsmasterlist/BillMasterList.csv" type="button" class="btn btn-primary msg-style">CSV</a>
+                            <a href="/2018rs/misc/billsmasterlist/legislation.json" type="button" class="btn btn-primary msg-style" target="_blank">JSON</a>
+                        </li>
+
+
+                        <li class="modal-style">
+                            2017 Regular Session <a href="/2017rs/misc/billsmasterlist/BillMasterList.csv" type="button" class="btn btn-primary msg-style">CSV</a>
+                            <a href="/2017rs/misc/billsmasterlist/legislation.json" type="button" class="btn btn-primary msg-style" target="_blank">JSON</a>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+            <div class="modal-footer">
+                <a href="http://mgaleg.maryland.gov/pubs-current/current-open-data-help.pdf" target="_blank">Open Data Help</a>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+                    </li>
+                    <li>
+                        <div class="mt-4 footer-content" id="google_translate_element"></div>
+                    </li>
+                </ul>
+
+            </div>
+            <!-- Grid column -->
+
+        </div>
+        <!-- Grid row -->
+
+    </div>
+    <!-- Footer Links -->
+
+
+</div>
+
+
+<script type="text/javascript">
+    function googleTranslateElementInit() {
+        new google.translate.TranslateElement({ pageLanguage: 'en' }, 'google_translate_element');
+    }
+</script>
+
+<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+        </footer>
+
+
+        <script src="/mgawebsite/bundles/lib?v=bH4mn383BfL7r5ZlzPxe1_OHWdSczUP24T_TNDIM3pA1"></script>
+
+
+        <script>
+
+            window.onload = function () {
+                findContrast();
+                findToggleImages();
+                findZoom();
+            };
+
+            $(document).ready(function () {
+                //Scroll to top logic
+                JumpToTop('#back-to-top');
+            });
+
+        </script>
+
+
+        
+    <script src="/mgawebsite/Scripts/DataTables/dataTables.buttons.js"></script>
+
+    <script src="/mgawebsite/Scripts/DataTables/buttons.print.js"></script>
+
+    <script src="/mgawebsite/Content/DataTables/css/jquery.dataTables.css"></script>
+
+    <script src="/mgawebsite/Content/DataTables/css/buttons.dataTables.css"></script>
+
+
+    <script>
+    $(document).ready(function () {
+        var elementsProceed = document.querySelectorAll(".proceedline");
+        setTables(elementsProceed[0]);
+        var divAgenda = document.querySelectorAll(".agendaline_div");
+        if (divAgenda == null && divAgenda[0].clientHeight >= 227) {
+            var head = document.querySelectorAll(".agenda-head");
+            for (i = 0; i < head.length; ++i) {
+                head[i].setAttribute("style", "margin-right:0rem !important");
+            }
+            //document.querySelectorAll(".agenda-head").forEach(el => el.setAttribute("style", "margin-right:0rem !important"));
+        }
+    });
+
+    $(function () {
+        //var id = 'house-55-';
+        var isLive = 'false';
+        var streamUnavailable = $('#stream-status').val();
+        var timer = 15000;
+        var streamRefreshTimer = 10000;
+        const webroot = '/mgawebsite';
+
+        if (isLive !== "false") {
+            if (streamUnavailable == "True") {
+                var streamTimeout = setTimeout(function refreshStream() {
+
+                    // Stop the timer if stream is available
+                    if (streamUnavailable != "True") {
+                        stopTimer(streamTimeout);
+                        return;
+                    }
+
+                    // Reload the stream div if live stream is still unavailable
+                    var elementsProceedDiv = document.querySelectorAll(".stream-div");
+                    $(elementsProceedDiv[0]).empty().load('/mgawebsite/FloorActions/RefreshLiveStream/house-55-?viewPage=Media', function () {
+                        streamUnavailable = $('#stream-status').val();
+                    }).delay(500).fadeIn(500);
+
+                    setTimeout(refreshStream, streamRefreshTimer);
+                }, streamRefreshTimer);
+            }
+
+            setTimeout(function run() {
+                var refresh = $('#chkRefresh').is(":checked");
+                if (refresh) {
+                    var url = webroot + '/FloorActions/CheckProceedingsChanged';
+                    var myJson = { 'id': 'house-55-', 'viewPage': 'Media' };
+                    $.ajax({
+                        url: url,
+                        method: "POST",
+                        dataType: "json",
+                        contentType: "application/json;charset=utf-8",
+                        data: JSON.stringify(myJson),
+                        success: function (response) {
+                            // Reload the proceedings div if a change has occurred since the last time the screen was refreshed
+                            if (response.ProceedingsChanged) {
+                                var elementsProceedDiv = document.querySelectorAll(".proceedline_div");
+                                $(elementsProceedDiv[0]).empty().load('/mgawebsite/FloorActions/GetProceedings/house-55-?viewPage=Media', function () {
+                                    var elementsProceed = document.querySelectorAll(".proceedline");
+                                    setTables(elementsProceed[0]);
+                                    $(elementsProceedDiv[0]).focus();
+                                }).delay(500).fadeIn(500);
+                            }
+                        }
+                    });
+                }
+                setTimeout(run, timer);
+            }, timer);
+
+            setTimeout(function run() {
+                var url = webroot + '/FloorActions/CheckAgendaChanged';
+                var myJson = { 'id': 'house-55-', 'viewPage': 'Media' };
+
+                $.ajax({
+                    url: url,
+                    method: "POST",
+                    dataType: "json",
+                    contentType: "application/json;charset=utf-8",
+                    data: JSON.stringify(myJson),
+                    success: function (response) {
+                        // Reload the agenda div if a change has occurred since the last time the screen was refreshed
+                        if (response.AgendaChanged) {
+                            var elementsAgendaDiv = document.querySelectorAll(".agendaline_div_1");
+                            $(elementsAgendaDiv[0]).empty().load('/mgawebsite/FloorActions/GetAgenda/house-55-?viewPage=Media', function () {
+                                $(elementsAgendaDiv[0]).focus();
+                            }).delay(500).fadeIn(500);
+                        }
+                    }
+                });
+                setTimeout(run, timer);
+            }, timer);
+
+        }
+    });
+
+    function stopTimer(timerId) {
+        clearTimeout(timerId);
+    };
+
+    function setTables(selector) {
+        $(selector).DataTable({
+            retrieve: true,
+            deferRender: true,
+            dom:
+                "<'row'<'col-sm-12'tr>>" +
+                "<'row'<'col-sm-6'l><'col-sm-6 text-center'B><'col-sm-0'f>>",
+            buttons: [{
+                extend: 'print',
+                text: 'Print <i class="fa fa-print"></i>',
+                titleAttr: 'Print',
+                className: 'btn btn-outline-secondary float-right mt-3'
+            }],
+            paging: false,
+            ordering: false,
+            info: false,
+            searching: false,
+            scroller: true,
+            scrollY: "80vh",
+            scrollCollapse: true,
+            fixedHeader: true
+        });
+
+        var refresh = $('#chkRefresh').is(":checked");
+        if (refresh == true) {
+            $(selector).closest(".proceedline_div .dataTables_scrollBody").scrollTop(999999);
+        }
+    };
+
+    function SwapAV(videoLink, audioLink, clickedBtn) {
+        var AVFrame = document.getElementById('av-frame');
+        if (clickedBtn == 'audio') {
+            AVFrame.src = audioLink;
+            document.getElementById('btnAV1').setAttribute("class", "btn btn-primary rounded");
+            document.getElementById('btnAV2').setAttribute("class", "btn btn-light rounded");
+        }
+        else if (clickedBtn == 'video') {
+            AVFrame.src = videoLink;
+            document.getElementById('btnAV1').setAttribute("class", "btn btn-light rounded");
+            document.getElementById('btnAV2').setAttribute("class", "btn btn-primary rounded");
+        }
+    };
+
+    $(document).mousemove(function () {
+        $('[data-toggle="tooltip"]').tooltip({
+            trigger: 'hover'
+
+        });
+    });
+    </script>
+
+
+        
+        <a id="back-to-top" href="#" class="btn btn-primary btn-lg back-to-top" role="button" title="Click to return on the top page" data-toggle="tooltip" data-placement="left"><span class="fa fa-chevron-up"></span><span class="sr-only">Click to return on the top page</span></a>
+
+
+
+    </body>
+</html>

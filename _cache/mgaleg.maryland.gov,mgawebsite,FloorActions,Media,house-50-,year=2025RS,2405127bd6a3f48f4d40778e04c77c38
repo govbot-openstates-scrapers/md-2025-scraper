@@ -1,0 +1,1053 @@
+status: 200
+encoding: utf-8
+Cache-Control: private,no-store, must-revalidate, max-age=0
+Pragma: no-cache
+Content-Type: text/html; charset=utf-8
+Content-Encoding: gzip
+Expires: 0
+Vary: Accept-Encoding
+Server: Microsoft-IIS/10.0
+X-AspNetMvc-Version: 5.2
+X-AspNet-Version: 4.0.30319
+X-Powered-By: ASP.NET
+Date: Fri, 01 Jan 2027 02:56:49 GMT
+Content-Length: 8157
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Floor Actions - House</title>
+    <link href="/mgawebsite/Content/css?v=YyDqYqujcXri9LyPwgEJ19ReK_0RYfKCazmVmq-LYOo1" rel="stylesheet"/>
+
+    <script src="/mgawebsite/bundles/modernizr?v=inCVuEFe6J4Q07A0AcRsbJic_UE5MwpRMNGcOtk94TE1"></script>
+
+    <link href="https://use.typekit.net/rnf4kpu.css" rel="stylesheet" type="text/css">
+    <script src="/mgawebsite/Scripts/AccessibilityWidget.js"></script>
+</head>
+
+    <body>
+
+        <div class="container-fluid rounded view-page-content" style="min-height: 35.25rem;">
+            
+
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-sm-12">
+
+
+                        <h2>House Floor Actions (3/25/2025)</h2>
+        </div>
+    </div>
+    <p></p>
+    <div class="row">
+        <div class="media-width">
+            <div class="stream-div">
+                    <div class="embed-responsive embed-responsive-16by9">
+        <iframe class="embed-responsive-item" src=/MediaContent/5790b9de-373e-4db2-80f4-2aa38942c493.mp4
+                allow="autoplay" allowfullscreen></iframe>
+    </div>
+
+<input Value="False" data-val="true" data-val-required="The StreamUnavailable field is required." id="stream-status" name="StreamUnavailable" type="hidden" value="False" />
+            </div>
+
+            
+            <p></p>
+            <div class="agendaline_div_1">
+<div class="list-group">
+                <h6 class="agenda-header agenda-head p-2">
+                    House
+                     Agenda for Proceedings No.  50 
+                </h6>
+                <div class="agendaline_div">
+                                        <a href="/mgawebsite/FloorActions/Agenda/house-50-?ys=2025RS#SpecialOrders53   "
+                                           target="_blank" class="list-group-item list-group-item-action d-flex justify-content-between align-content-center agenda_link">
+                                            Special Order Calendar No. 53
+                                            <span class="badge badge-default float-right mt-2">Completed</span>
+                                        </a>
+                                        <a href="/mgawebsite/FloorActions/Agenda/house-50-?ys=2025RS#SpecialOrders54   "
+                                           target="_blank" class="list-group-item list-group-item-action d-flex justify-content-between align-content-center agenda_link">
+                                            Special Order Calendar No. 54
+                                            <span class="badge badge-default float-right mt-2">Completed</span>
+                                        </a>
+                </div>
+</div>
+            </div>
+        </div>
+
+        <div class="col-sm-6">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-sm-12">
+                        <div class="proceedline_div pr-0 no-footer">
+
+        <table class="table table-striped proceedline">
+            <thead class="table-header">
+                <tr>
+                    <th>House Proceedings No. 50 </th>
+                </tr>
+            </thead>
+            <tbody>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Convened 10:00 AM, Legislative Day 03/10/25, Calendar Day 03/25/25
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Quorum:   <a href="/2025RS/votes/house/0844.pdf" target="_blank">135</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            House Resolutions
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Special Orders  No. 53
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0350?ys=2025RS" target="_blank" title="Budget Bill (Fiscal Year 2026)">HB 350</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Favorable with Amendments
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#1-9) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#10-19) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#20-33) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#34-50) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#51-68)
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#51-61) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#63-64) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#66-68) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#62) Adopted <a href="/2025RS/votes/house/0845.pdf" target="_blank">(102-35)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#65) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#69-91) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#92-106) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#107-119)
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#107-114) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#115) Adopted <a href="/2025RS/votes/house/0846.pdf" target="_blank">(91-36)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#116-119) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#120-134) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#135-151)
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#135-142) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#143) Adopted <a href="/2025RS/votes/house/0847.pdf" target="_blank">(102-29)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#144-151) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#152-157) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#158-182) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#183-199) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Favorable with Amendments Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment {<a href="/2025RS/amds/bil_0000/HB0350_86312201.pdf" target="_blank">863122/1</a>   (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/buckel01?ys=2025RS" target="_blank">Delegate Buckel</a>)  Rejected <a href="/2025RS/votes/house/0848.pdf" target="_blank">(36-99)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment {<a href="/2025RS/amds/bil_0000/HB0350_38352901.pdf" target="_blank">383529/1</a>   (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/pippy01?ys=2025RS" target="_blank">Delegate Pippy</a>)  Rejected <a href="/2025RS/votes/house/0849.pdf" target="_blank">(37-96)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment {<a href="/2025RS/amds/bil_0000/HB0350_35392501.pdf" target="_blank">353925/1</a>   (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/pippy01?ys=2025RS" target="_blank">Delegate Pippy</a>)  Rejected <a href="/2025RS/votes/house/0850.pdf" target="_blank">(36-99)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment {<a href="/2025RS/amds/bil_0000/HB0350_45362201.pdf" target="_blank">453622/1</a>   (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/morgan02?ys=2025RS" target="_blank">Delegate M. Morgan</a>)  Rejected <a href="/2025RS/votes/house/0851.pdf" target="_blank">(36-98)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment {<a href="/2025RS/amds/bil_0000/HB0350_27312401.pdf" target="_blank">273124/1</a>   (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/arentz01?ys=2025RS" target="_blank">Delegate Arentz</a>)  Rejected <a href="/2025RS/votes/house/0852.pdf" target="_blank">(37-97)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment {<a href="/2025RS/amds/bil_0000/HB0350_47312301.pdf" target="_blank">473123/1</a>   (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/arentz01?ys=2025RS" target="_blank">Delegate Arentz</a>)  Rejected <a href="/2025RS/votes/house/0853.pdf" target="_blank">(35-95)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment {<a href="/2025RS/amds/bil_0000/HB0350_19302801.pdf" target="_blank">193028/1</a>   (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/jacobs j?ys=2025RS" target="_blank">Delegate Jacobs</a>)  Rejected <a href="/2025RS/votes/house/0854.pdf" target="_blank">(36-99)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment {<a href="/2025RS/amds/bil_0000/HB0350_91382901.pdf" target="_blank">913829/1</a>   (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/chisholm01?ys=2025RS" target="_blank">Delegate Chisholm</a>)  Rejected <a href="/2025RS/votes/house/0855.pdf" target="_blank">(47-91)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Second Reading Passed with Amendments
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Special Orders  No. 54
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-4 text-left font-weight-bold">
+                                             <a data-toggle="tooltip" href="/mgawebsite/Legislation/Details/HB0352?ys=2025RS" target="_blank" title="Budget Reconciliation and Financing Act of 2025">HB 352</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Favorable with Amendments {<a href="/2025RS/amds/bil_0002/HB0352_46392401.pdf" target="_blank">463924/1</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#1-9)
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#1) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#2) Adopted <a href="/2025RS/votes/house/0856.pdf" target="_blank">(92-45)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#3-9) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#10-20) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#21-34)
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#21-33) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#34) Adopted <a href="/2025RS/votes/house/0857.pdf" target="_blank">(97-39)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#35-45) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#46) Adopted <a href="/2025RS/votes/house/0858.pdf" target="_blank">(90-47)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#47-53)
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#47-49) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#50)
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Motion Vote Previous Question  (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/lewis02?ys=2025RS" target="_blank">Delegate J. Lewis</a>)  Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#50) Adopted <a href="/2025RS/votes/house/0859.pdf" target="_blank">(99-37)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#51) Adopted <a href="/2025RS/votes/house/0860.pdf" target="_blank">(88-47)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#52-53) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#54-56)
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#54) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#55)
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Motion Vote Previous Question  (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/lewis02?ys=2025RS" target="_blank">Delegate J. Lewis</a>)  Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#55) Adopted <a href="/2025RS/votes/house/0861.pdf" target="_blank">(85-48)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#56) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Committee Amendment (#57-71) Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Favorable with Amendments Adopted
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment {<a href="/2025RS/amds/bil_0002/HB0352_47352201.pdf" target="_blank">473522/1</a>   (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/griffith02?ys=2025RS" target="_blank">Delegate Griffith</a>)  Rejected <a href="/2025RS/votes/house/0862.pdf" target="_blank">(39-93)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment {<a href="/2025RS/amds/bil_0002/HB0352_64372201.pdf" target="_blank">643722/1</a>   (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/buckel01?ys=2025RS" target="_blank">Delegate Buckel</a>)  Rejected <a href="/2025RS/votes/house/0863.pdf" target="_blank">(41-91)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment {<a href="/2025RS/amds/bil_0002/HB0352_55392601.pdf" target="_blank">553926/1</a>   (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/grammer01?ys=2025RS" target="_blank">Delegate Grammer</a>) 
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Motion Vote Previous Question  (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/lewis02?ys=2025RS" target="_blank">Delegate J. Lewis</a>)  Adopted <a href="/2025RS/votes/house/0864.pdf" target="_blank">(94-37)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment  (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/grammer01?ys=2025RS" target="_blank">Delegate Grammer</a>)  Rejected <a href="/2025RS/votes/house/0865.pdf" target="_blank">(39-93)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment {<a href="/2025RS/amds/bil_0002/HB0352_75372201.pdf" target="_blank">753722/1</a>   (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/schmidt01?ys=2025RS" target="_blank">Delegate Schmidt</a>)  Rejected <a href="/2025RS/votes/house/0866.pdf" target="_blank">(39-92)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment {<a href="/2025RS/amds/bil_0002/HB0352_88362901.pdf" target="_blank">883629/1</a>   (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/morgan03?ys=2025RS" target="_blank">Delegate T. Morgan</a>)  Rejected <a href="/2025RS/votes/house/0867.pdf" target="_blank">(37-90)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment {<a href="/2025RS/amds/bil_0002/HB0352_67322501.pdf" target="_blank">673225/1</a>   (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/nkongolo01?ys=2025RS" target="_blank">Delegate Nkongolo</a>)  Rejected <a href="/2025RS/votes/house/0868.pdf" target="_blank">(38-92)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment {<a href="/2025RS/amds/bil_0002/HB0352_62342101.pdf" target="_blank">623421/1</a>   (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/miller03?ys=2025RS" target="_blank">Delegate Miller</a>)  Rejected <a href="/2025RS/votes/house/0869.pdf" target="_blank">(36-91)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment {<a href="/2025RS/amds/bil_0002/HB0352_64382701.pdf" target="_blank">643827/1</a>   (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/pippy01?ys=2025RS" target="_blank">Delegate Pippy</a>)  Rejected <a href="/2025RS/votes/house/0870.pdf" target="_blank">(44-84)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment {<a href="/2025RS/amds/bil_0002/HB0352_77322701.pdf" target="_blank">773227/1</a>   (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/tomlinson01?ys=2025RS" target="_blank">Delegate Tomlinson</a>)  Rejected <a href="/2025RS/votes/house/0871.pdf" target="_blank">(45-85)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment {<a href="/2025RS/amds/bil_0002/HB0352_90322501.pdf" target="_blank">903225/1</a>   (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/buckel01?ys=2025RS" target="_blank">Delegate Buckel</a>)  Rejected <a href="/2025RS/votes/house/0872.pdf" target="_blank">(36-92)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment {<a href="/2025RS/amds/bil_0002/HB0352_40332101.pdf" target="_blank">403321/1</a>   (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/hornberger01?ys=2025RS" target="_blank">Delegate Hornberger</a>)  Rejected <a href="/2025RS/votes/house/0873.pdf" target="_blank">(38-87)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment {<a href="/2025RS/amds/bil_0002/HB0352_83352501.pdf" target="_blank">833525/1</a>   (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/buckel01?ys=2025RS" target="_blank">Delegate Buckel</a>)  Rejected <a href="/2025RS/votes/house/0874.pdf" target="_blank">(33-96)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment {<a href="/2025RS/amds/bil_0002/HB0352_43342901.pdf" target="_blank">433429/1</a>   (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/valentine01?ys=2025RS" target="_blank">Delegate Valentine</a>)  Rejected <a href="/2025RS/votes/house/0875.pdf" target="_blank">(42-88)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Floor Amendment {<a href="/2025RS/amds/bil_0002/HB0352_63332701.pdf" target="_blank">633327/1</a>   (<a data-toggle="tooltip" href="/mgawebsite/Members/Details/morgan03?ys=2025RS" target="_blank">Delegate T. Morgan</a>)  Rejected <a href="/2025RS/votes/house/0876.pdf" target="_blank">(46-87)</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-5 text-left">
+                                            Second Reading Passed with Amendments
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Announcements
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Quorum:   <a href="/2025RS/votes/house/0877.pdf" target="_blank">132</a>
+                                        </td>
+
+                        </tr>
+                        <tr>
+                                        <td class="pl-1 text-left font-weight-bold">
+                                            Adjourned 4:35 PM, until Mar 26, 2025 at 10:00 AM, (Legislative Day 03/11)  
+                                        </td>
+
+                        </tr>
+            </tbody>
+        </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+        </div>
+
+        <footer>
+            
+<div class="footer">
+
+
+    <!-- Footer Links -->
+    <div class="container-fluid text-center text-md-left">
+
+        <!-- Grid row -->
+        <div class="row">
+
+            <!-- Grid column -->
+            <div class="col-md-2 mx-auto">
+
+                <img src="/Images/Current/Shared/Seal_of_Maryland.png" class="footer-seal" alt="Maryland General Assembly" />
+
+            </div>
+            <!-- Grid column -->
+
+            <hr class="clearfix w-100 d-md-none">
+
+            <!-- Grid column -->
+            <div class="col-md-3 mx-auto">
+
+                <!-- Links -->
+                <div class="footer-header mt-1 mb-1">Helpful Links</div>
+
+                <ul class="list-unstyled">
+                    <li>
+                        <div class="footer-content"><a class="footer-links" href="https://www.maryland.gov/Pages/default.aspx" rel="noreferrer noopener" target="_blank">Executive Branch</a></div>
+                    </li>
+                    <li>
+                        <div class="footer-content"><a class="footer-links" href="https://www.courts.state.md.us/" rel="noreferrer noopener" target="_blank">Judicial Branch</a></div>
+                    </li>
+                    <li>
+                        <div class="footer-content"><a class="footer-links" href="http://dls.maryland.gov/home/" rel="noreferrer noopener" target="_blank">Department of Legislative Services</a></div>
+                    </li>
+                    <li>
+                        <div class="footer-content"><a class="footer-links" href="https://www.ola.state.md.us/" rel="noreferrer noopener" target="_blank">Office of Legislative Audits</a></div>
+                    </li>
+                    <li>
+                        <div class="footer-content"><a class="footer-links" href="https://www.ola.state.md.us/fraud/ola-fraud-hotline/" rel="noreferrer noopener" target="_blank">Report Fraud & Abuse in State Government</a></div>
+                    </li>
+                </ul>
+
+            </div>
+            <!-- Grid column -->
+
+            <hr class="clearfix w-100 d-md-none">
+
+            <!-- Grid column -->
+            <div class="col-md-3 mx-auto">
+
+                <!-- Links -->
+                <div class="footer-header mt-1 mb-1">Quick Links</div>
+
+                <ul class="list-unstyled">
+                    <li>
+                        <div class="footer-content"><a class="footer-links" href="http://dls.maryland.gov/library/educational-tours/" target="_blank">Guided Tours</a></div>
+                    </li>
+                    <li>
+                        <div class="footer-content"><a class="footer-links" href="/mgawebsite/Information/Text/contact_us">Contact Us</a></div>
+                    </li>
+                    <li>
+                        <div class="footer-content"><a class="footer-links" href="/mgawebsite/Information/Text/visit">Visit</a></div>
+                    </li>
+                    <li>
+                        <div class="footer-content"><a class="footer-links" href="/mgawebsite/Information/Text/about_mga">About the General Assembly</a></div>
+                    </li>
+                    <li>
+                        <div class="footer-content"><a class="footer-links" href="/mgawebsite/Information/Text/access">Accessibility</a></div>
+                    </li>
+                    <li>
+                        <div class="footer-content"><a class="footer-links" href="/mgawebsite/Information/Text/privacy_notice">Privacy Notice</a></div>
+                    </li>
+                    <li>
+                        <div class="footer-content"><a class="footer-links" rel="noreferrer noopener" target="_blank" href="/mgawebsite/Information/VideoTutorials">Video Tutorials</a></div>
+
+                    </li>
+                </ul>
+
+            </div>
+            <!-- Grid column -->
+
+            <hr class="clearfix w-100 d-md-none">
+
+            <!-- Grid column -->
+            <div class="col-md-3 mx-auto">
+
+                <!-- Links -->
+                <div class="footer-header mt-1 mb-1">Helpful Tools</div>
+
+                <ul class="list-unstyled">
+                    <li>
+                        <div class="footer-content">Download <a href="#" class="footer-links" data-toggle="modal" data-target="#legislative-data">Legislative Data</a>
+
+<!-- Modal -->
+<div class="modal fade contactForm modal-color" id="legislative-data" tabindex="-1" role="dialog" aria-labelledby="legislativeDataLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title bold-text modal-text-color" id="legislativeDataLabel">Open Legislative Data Download</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-text-color">You are about to download a "comma-separated values" (CSV) file and/or a JSON file.</div>
+
+                <div class="btn-style modal-text-color">
+                    <text class="bold-text">The file includes</text> information such as number, sponsor, title, legislative status, synopsis, committee assignments,
+                    legislative history, hearing dates, etc for each piece of legislation introduced during the selected legislative session.
+                </div>
+
+                <div class="btn-style modal-text-color">
+                    <text class="bold-text">A word about the file format:</text> CSV and JSON files are common file formats, widely supported by consumer and business applications and is used to move data between programs.
+                    The file you download can be imported into Excel, a text editor, browser, or any other application that supports the CSV and JSON formats. To save, right-click button and save as desired file format.
+                </div>
+
+                <div class="modal-text-color modal-style">
+                    <ul class="list-unstyled">
+                        <li class="modal-style">
+                            2027 Regular Session <a href="/2027rs/misc/billsmasterlist/BillMasterList.csv" type="button" class="btn btn-primary msg-style">CSV</a>
+                            <a href="/2027rs/misc/billsmasterlist/legislation.json" type="button" class="btn btn-primary msg-style" target="_blank">JSON</a>
+                            &nbsp;*Updated hourly
+                        </li>
+
+                        <li class="modal-style">
+                            2026 Special Session <a href="/2026s1/misc/billsmasterlist/BillMasterList.csv" type="button" class="btn btn-primary msg-style">CSV</a>
+                            <a href="/2026s1/misc/billsmasterlist/legislation.json" type="button" class="btn btn-primary msg-style" target="_blank">JSON</a>
+                        </li>
+
+                        <li class="modal-style">
+                            2026 Regular Session <a href="/2026rs/misc/billsmasterlist/BillMasterList.csv" type="button" class="btn btn-primary msg-style">CSV</a>
+                            <a href="/2026rs/misc/billsmasterlist/legislation.json" type="button" class="btn btn-primary msg-style" target="_blank">JSON</a>
+                        </li>
+
+                        <li class="modal-style">
+                            2025 Regular Session <a href="/2025rs/misc/billsmasterlist/BillMasterList.csv" type="button" class="btn btn-primary msg-style">CSV</a>
+                            <a href="/2025rs/misc/billsmasterlist/legislation.json" type="button" class="btn btn-primary msg-style" target="_blank">JSON</a>
+                        </li>
+
+                        <li class="modal-style">
+                            2024 Regular Session <a href="/2024rs/misc/billsmasterlist/BillMasterList.csv" type="button" class="btn btn-primary msg-style">CSV</a>
+                            <a href="/2024rs/misc/billsmasterlist/legislation.json" type="button" class="btn btn-primary msg-style" target="_blank">JSON</a>
+                        </li>
+
+                        <li class="modal-style">
+                            2023 Regular Session <a href="/2023rs/misc/billsmasterlist/BillMasterList.csv" type="button" class="btn btn-primary msg-style">CSV</a>
+                            <a href="/2023rs/misc/billsmasterlist/legislation.json" type="button" class="btn btn-primary msg-style" target="_blank">JSON</a>
+                        </li>
+
+                        <li class="modal-style">
+                            2022 Regular Session <a href="/2022rs/misc/billsmasterlist/BillMasterList.csv" type="button" class="btn btn-primary msg-style">CSV</a>
+                            <a href="/2022rs/misc/billsmasterlist/legislation.json" type="button" class="btn btn-primary msg-style" target="_blank">JSON</a>
+                        </li>
+
+                        <li class="modal-style">
+                            2021 Special Session <a href="/2021s1/misc/billsmasterlist/BillMasterList.csv" type="button" class="btn btn-primary msg-style">CSV</a>
+                            <a href="/2021s1/misc/billsmasterlist/legislation.json" type="button" class="btn btn-primary msg-style" target="_blank">JSON</a>
+                        </li>
+
+                        <li class="modal-style">
+                            2021 Regular Session <a href="/2021rs/misc/billsmasterlist/BillMasterList.csv" type="button" class="btn btn-primary msg-style">CSV</a>
+                            <a href="/2021rs/misc/billsmasterlist/legislation.json" type="button" class="btn btn-primary msg-style" target="_blank">JSON</a>
+                        </li>
+
+                        <li class="modal-style">
+                            2020 Regular Session <a href="/2020rs/misc/billsmasterlist/BillMasterList.csv" type="button" class="btn btn-primary msg-style">CSV</a>
+                            <a href="/2020rs/misc/billsmasterlist/legislation.json" type="button" class="btn btn-primary msg-style" target="_blank">JSON</a>
+                        </li>
+
+
+                        <li class="modal-style">
+                            2019 Regular Session <a href="/2019rs/misc/billsmasterlist/BillMasterList.csv" type="button" class="btn btn-primary msg-style">CSV</a>
+                            <a href="/2019rs/misc/billsmasterlist/legislation.json" type="button" class="btn btn-primary msg-style" target="_blank">JSON</a>
+                        </li>
+
+
+                        <li class="modal-style">
+                            2018 Regular Session <a href="/2018rs/misc/billsmasterlist/BillMasterList.csv" type="button" class="btn btn-primary msg-style">CSV</a>
+                            <a href="/2018rs/misc/billsmasterlist/legislation.json" type="button" class="btn btn-primary msg-style" target="_blank">JSON</a>
+                        </li>
+
+
+                        <li class="modal-style">
+                            2017 Regular Session <a href="/2017rs/misc/billsmasterlist/BillMasterList.csv" type="button" class="btn btn-primary msg-style">CSV</a>
+                            <a href="/2017rs/misc/billsmasterlist/legislation.json" type="button" class="btn btn-primary msg-style" target="_blank">JSON</a>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+            <div class="modal-footer">
+                <a href="http://mgaleg.maryland.gov/pubs-current/current-open-data-help.pdf" target="_blank">Open Data Help</a>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+                    </li>
+                    <li>
+                        <div class="mt-4 footer-content" id="google_translate_element"></div>
+                    </li>
+                </ul>
+
+            </div>
+            <!-- Grid column -->
+
+        </div>
+        <!-- Grid row -->
+
+    </div>
+    <!-- Footer Links -->
+
+
+</div>
+
+
+<script type="text/javascript">
+    function googleTranslateElementInit() {
+        new google.translate.TranslateElement({ pageLanguage: 'en' }, 'google_translate_element');
+    }
+</script>
+
+<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+        </footer>
+
+
+        <script src="/mgawebsite/bundles/lib?v=bH4mn383BfL7r5ZlzPxe1_OHWdSczUP24T_TNDIM3pA1"></script>
+
+
+        <script>
+
+            window.onload = function () {
+                findContrast();
+                findToggleImages();
+                findZoom();
+            };
+
+            $(document).ready(function () {
+                //Scroll to top logic
+                JumpToTop('#back-to-top');
+            });
+
+        </script>
+
+
+        
+    <script src="/mgawebsite/Scripts/DataTables/dataTables.buttons.js"></script>
+
+    <script src="/mgawebsite/Scripts/DataTables/buttons.print.js"></script>
+
+    <script src="/mgawebsite/Content/DataTables/css/jquery.dataTables.css"></script>
+
+    <script src="/mgawebsite/Content/DataTables/css/buttons.dataTables.css"></script>
+
+
+    <script>
+    $(document).ready(function () {
+        var elementsProceed = document.querySelectorAll(".proceedline");
+        setTables(elementsProceed[0]);
+        var divAgenda = document.querySelectorAll(".agendaline_div");
+        if (divAgenda == null && divAgenda[0].clientHeight >= 227) {
+            var head = document.querySelectorAll(".agenda-head");
+            for (i = 0; i < head.length; ++i) {
+                head[i].setAttribute("style", "margin-right:0rem !important");
+            }
+            //document.querySelectorAll(".agenda-head").forEach(el => el.setAttribute("style", "margin-right:0rem !important"));
+        }
+    });
+
+    $(function () {
+        //var id = 'house-50-';
+        var isLive = 'false';
+        var streamUnavailable = $('#stream-status').val();
+        var timer = 15000;
+        var streamRefreshTimer = 10000;
+        const webroot = '/mgawebsite';
+
+        if (isLive !== "false") {
+            if (streamUnavailable == "True") {
+                var streamTimeout = setTimeout(function refreshStream() {
+
+                    // Stop the timer if stream is available
+                    if (streamUnavailable != "True") {
+                        stopTimer(streamTimeout);
+                        return;
+                    }
+
+                    // Reload the stream div if live stream is still unavailable
+                    var elementsProceedDiv = document.querySelectorAll(".stream-div");
+                    $(elementsProceedDiv[0]).empty().load('/mgawebsite/FloorActions/RefreshLiveStream/house-50-?viewPage=Media', function () {
+                        streamUnavailable = $('#stream-status').val();
+                    }).delay(500).fadeIn(500);
+
+                    setTimeout(refreshStream, streamRefreshTimer);
+                }, streamRefreshTimer);
+            }
+
+            setTimeout(function run() {
+                var refresh = $('#chkRefresh').is(":checked");
+                if (refresh) {
+                    var url = webroot + '/FloorActions/CheckProceedingsChanged';
+                    var myJson = { 'id': 'house-50-', 'viewPage': 'Media' };
+                    $.ajax({
+                        url: url,
+                        method: "POST",
+                        dataType: "json",
+                        contentType: "application/json;charset=utf-8",
+                        data: JSON.stringify(myJson),
+                        success: function (response) {
+                            // Reload the proceedings div if a change has occurred since the last time the screen was refreshed
+                            if (response.ProceedingsChanged) {
+                                var elementsProceedDiv = document.querySelectorAll(".proceedline_div");
+                                $(elementsProceedDiv[0]).empty().load('/mgawebsite/FloorActions/GetProceedings/house-50-?viewPage=Media', function () {
+                                    var elementsProceed = document.querySelectorAll(".proceedline");
+                                    setTables(elementsProceed[0]);
+                                    $(elementsProceedDiv[0]).focus();
+                                }).delay(500).fadeIn(500);
+                            }
+                        }
+                    });
+                }
+                setTimeout(run, timer);
+            }, timer);
+
+            setTimeout(function run() {
+                var url = webroot + '/FloorActions/CheckAgendaChanged';
+                var myJson = { 'id': 'house-50-', 'viewPage': 'Media' };
+
+                $.ajax({
+                    url: url,
+                    method: "POST",
+                    dataType: "json",
+                    contentType: "application/json;charset=utf-8",
+                    data: JSON.stringify(myJson),
+                    success: function (response) {
+                        // Reload the agenda div if a change has occurred since the last time the screen was refreshed
+                        if (response.AgendaChanged) {
+                            var elementsAgendaDiv = document.querySelectorAll(".agendaline_div_1");
+                            $(elementsAgendaDiv[0]).empty().load('/mgawebsite/FloorActions/GetAgenda/house-50-?viewPage=Media', function () {
+                                $(elementsAgendaDiv[0]).focus();
+                            }).delay(500).fadeIn(500);
+                        }
+                    }
+                });
+                setTimeout(run, timer);
+            }, timer);
+
+        }
+    });
+
+    function stopTimer(timerId) {
+        clearTimeout(timerId);
+    };
+
+    function setTables(selector) {
+        $(selector).DataTable({
+            retrieve: true,
+            deferRender: true,
+            dom:
+                "<'row'<'col-sm-12'tr>>" +
+                "<'row'<'col-sm-6'l><'col-sm-6 text-center'B><'col-sm-0'f>>",
+            buttons: [{
+                extend: 'print',
+                text: 'Print <i class="fa fa-print"></i>',
+                titleAttr: 'Print',
+                className: 'btn btn-outline-secondary float-right mt-3'
+            }],
+            paging: false,
+            ordering: false,
+            info: false,
+            searching: false,
+            scroller: true,
+            scrollY: "80vh",
+            scrollCollapse: true,
+            fixedHeader: true
+        });
+
+        var refresh = $('#chkRefresh').is(":checked");
+        if (refresh == true) {
+            $(selector).closest(".proceedline_div .dataTables_scrollBody").scrollTop(999999);
+        }
+    };
+
+    function SwapAV(videoLink, audioLink, clickedBtn) {
+        var AVFrame = document.getElementById('av-frame');
+        if (clickedBtn == 'audio') {
+            AVFrame.src = audioLink;
+            document.getElementById('btnAV1').setAttribute("class", "btn btn-primary rounded");
+            document.getElementById('btnAV2').setAttribute("class", "btn btn-light rounded");
+        }
+        else if (clickedBtn == 'video') {
+            AVFrame.src = videoLink;
+            document.getElementById('btnAV1').setAttribute("class", "btn btn-light rounded");
+            document.getElementById('btnAV2').setAttribute("class", "btn btn-primary rounded");
+        }
+    };
+
+    $(document).mousemove(function () {
+        $('[data-toggle="tooltip"]').tooltip({
+            trigger: 'hover'
+
+        });
+    });
+    </script>
+
+
+        
+        <a id="back-to-top" href="#" class="btn btn-primary btn-lg back-to-top" role="button" title="Click to return on the top page" data-toggle="tooltip" data-placement="left"><span class="fa fa-chevron-up"></span><span class="sr-only">Click to return on the top page</span></a>
+
+
+
+    </body>
+</html>
